@@ -3,7 +3,7 @@
 
 **ShowSpot AI** is an intelligent, agent-driven movie and event ticketing platform. Unlike traditional booking systems, it utilizes a suite of specialized AI agents to orchestrate the entire user journey—from discovering movies and personalized recommendations to automated seat selection and ticket generation.
 
-🚀 **Live Demo:** [https://agentic-ticketing-platform.vercel.app/](https://www.google.com/search?q=https://agentic-ticketing-platform.vercel.app/)
+🚀 **Live Demo:** [https://agentic-ticketing-platform.vercel.app/]([https://www.google.com/search?q=https://agentic-ticketing-platform.vercel.app/](https://agentic-ticketing-platform.vercel.app/auth))
 
 -----
 
